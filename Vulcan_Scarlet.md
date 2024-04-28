@@ -1,8 +1,22 @@
-# Welcome to the CSSE4011-FinalProject wiki!
+# CSSE4011-FinalProject Vulcan_Scarlet Wiki
 
+# Team Members
 
-# CSSE4011-FinalProject Vulcan_Scarlet
-**Final Projct for CSSE4011 in UQ 2024 Semester 1**<br>
+## Member A: DINGYI ZHANG
+
+- **Student ID**: `45593156`
+- **Responsibilities**:
+  - Handles Bluetooth communication between NRF52840 and M5Stack Core2.
+  - Develops the infrared encoding on the NRF52840 module.
+
+## Member B: XIAOWEI ZHANG
+
+- **Student ID**: `46169558`
+- **Responsibilities**:
+  - Conducts posture analysis using M5Core2 to generate control commands.
+  - Designs and implements the UI interface on M5Core2's display for controlling various devices.
+
+# Project introduce for Vulcan_Scarlet
 This project encompasses the development of a motion-sensing universal remote controller based on the M5 Core2 board, augmented with an infrared (IR) receiver/transmitter module. This versatile controller is designed to command any type of appliance that receives standard IR signals.
 
 Key to this system is the M5Core2 controller, which serves as the user interface and command centre. The M5Core2, running the Zephyr Real-Time Operating System (RTOS), captures the user's hand gestures to determine intent. These gestures are precisely interpreted through the onboard accelerometer and gyroscope sensors. To complement gesture control, a touch-enabled UI is generated on the M5Core2's display. This interactive interface allows users to seamlessly select the device they intend to control.
@@ -32,10 +46,10 @@ The universal remote should be tested across multiple devices to confirm its abi
 # Flow Chart
 
 ## 1. M5 Core2 Flowchart
-![M5 Core2 Flowchart](https://github.com/1317CBC/CSSE4011-FinalProject/blob/main/flowchart/M5core2.png "M5 Core2 Flowchart")
+![M5 Core2 Flowchart](flowchart/M5core2.png "M5 Core2 Flowchart")
 
 ## 2. nrf52840dk_nrf52840 flowchart
-![View nrf52840dk_nrf52840 Flowchart](https://github.com/1317CBC/CSSE4011-FinalProject/blob/main/flowchart/nrf52840dk.png "nrf52840dk Flowchart")
+![View nrf52840dk_nrf52840 Flowchart](/flowchart/nrf52840dk.png "nrf52840dk Flowchart")
 
 
 # DIKW Pyramid Analysis of m5stack core2 and NRF 52840DK Universal Remote Control System
