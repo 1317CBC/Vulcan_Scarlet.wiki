@@ -1,4 +1,4 @@
-# CSSE4011-FinalProject Vulcan_Scarlet Wiki
+# Welcome to Vulcan_Scarlet Wiki
 
 # Team Members
 
