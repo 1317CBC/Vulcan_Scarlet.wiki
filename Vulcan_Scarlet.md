@@ -46,7 +46,7 @@ The universal remote should be tested across multiple devices to confirm its abi
 # Flow Chart
 
 ## 1. M5 Core2 Flowchart
-![M5 Core2 Flowchart](flowchart/M5core2.png "M5 Core2 Flowchart")
+![M5 Core2 Flowchart](https://github.com/1317CBC/Vulcan_Scarlet/blob/main/flowchart/M5core2.png "M5 Core2 Flowchart")
 
 ## 2. nrf52840dk_nrf52840 flowchart
 ![View nrf52840dk_nrf52840 Flowchart](/flowchart/nrf52840dk.png "nrf52840dk Flowchart")
